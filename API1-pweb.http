@@ -1,0 +1,6 @@
+@API1_pweb_HostAddress = http://localhost:5219
+
+GET {{API1_pweb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

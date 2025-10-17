@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API1-pweb", "API1-pweb.csproj", "{2F5FDC8A-BCD8-4BC9-A9DC-16260778E91D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F5FDC8A-BCD8-4BC9-A9DC-16260778E91D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F5FDC8A-BCD8-4BC9-A9DC-16260778E91D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F5FDC8A-BCD8-4BC9-A9DC-16260778E91D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F5FDC8A-BCD8-4BC9-A9DC-16260778E91D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {91D5F1E7-9D2F-4172-BE6C-9128A3237537}
+	EndGlobalSection
+EndGlobal
